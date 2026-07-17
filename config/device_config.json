@@ -1,0 +1,34 @@
+{
+  "device": {
+    "hardware_uuid": "TU-UNOQ-9E4A7B13",
+    "name": "Raspberry Pi Device 7"
+  },
+  "backend": {
+    "url": "https://third-umpire.com",
+    "api_version": "v1"
+  },
+  "services": {
+    "heartbeat": {
+      "enabled": true,
+      "interval_seconds": 60
+    },
+    "analytics": {
+      "enabled": false,
+      "interval_seconds": 3600
+    },
+    "metrics_hourly": {
+      "enabled": true,
+      "interval_seconds": 3600
+    },
+    "device_video_server": {
+      "enabled": true,
+      "host": "0.0.0.0",
+      "port": 8090,
+      "max_videos": 50
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/device.log"
+  }
+}

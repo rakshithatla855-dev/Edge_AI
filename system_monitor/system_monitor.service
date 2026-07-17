@@ -1,0 +1,36 @@
+[Unit]
+Description=System Metrics Monitor (Third Umpire edge device)
+Documentation=https://github.com/your-org/edge_video_analytics
+After=network.target
+Wants=network.target
+
+[Service]
+Type=simple
+User=rspicm5
+Group=rspicm5
+
+WorkingDirectory=/TU_Setup/TU_Apps/system_monitor
+
+ExecStart=/home/rspicm5/Krishna_TU/edge_video_analytics/venv/bin/python /TU_Setup/TU_Apps/system_monitor/sys.py
+
+# Restart policy
+Restart=always
+RestartSec=5
+StartLimitIntervalSec=60
+StartLimitBurst=10
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=system_monitor
+
+# Resource hints
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+
+# Environment
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

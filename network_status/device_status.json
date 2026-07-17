@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-07-15 18:00:00",
+  "network": {
+    "level": "excellent",
+    "icon": "??",
+    "score": 6,
+    "internet_connected": true,
+    "internet_latency_ms": 13.5,
+    "dvr_connected": true,
+    "dvr_latency_ms": 1.2
+  },
+  "recording": true,
+  "camera": "camera_7",
+  "crowd_count": 0
+}
